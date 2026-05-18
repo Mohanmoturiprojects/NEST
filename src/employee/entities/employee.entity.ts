@@ -1,0 +1,19 @@
+import { Column, Entity, PrimaryGeneratedColumn } from 'typeorm';
+
+@Entity()
+export class Employee {
+  @PrimaryGeneratedColumn()
+  id!: number;
+
+  @Column()
+  name!: string;
+
+  @Column()
+  salary!: number;
+
+  @Column()
+  address!: string;
+
+  @Column({ default: true })
+  isActive!: boolean;
+}
